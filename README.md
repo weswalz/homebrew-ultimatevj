@@ -37,4 +37,4 @@ The Homebrew-managed app also supports **Settings → Updates → Check for Upda
 
 The current channel is 0.6.0 Beta 2. Install updates between shows and check the release notes before updating.
 
-Developed and maintained by [Wes Walz](https://github.com/weswalz). Report application problems in the [release repository](https://github.com/weswalz/ULTIMATEVJ-releases/issues).
+Developed and maintained by [Wes Walz](https://github.com/weswalz). Report bugs in [Discord Bug Reporting](https://discord.gg/n5KePMKzWY), get help in [Discord Support](https://discord.gg/W2pgKbDHva), or join the [Ultimate VJ Facebook Group](https://www.facebook.com/groups/2548783355626629).
